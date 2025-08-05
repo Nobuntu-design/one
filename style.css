@@ -1,0 +1,68 @@
+ main{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #ffe0f0, #ffc6e2, #ffe6f7);
+  font-family: 'Poppins', 'Comic Sans MS', cursive, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: #4d004d;
+}
+.card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.6);
+  padding: 2rem;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+  max-width: 900px;
+  width: 90%;
+  transition: all 0.3s ease;
+}
+
+.image-section img{
+  width:300px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.image-section a:hover img {
+  transform: scale(1.05);
+  filter: grayscale(100%);
+}
+
+.content-section p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.content-section a {
+  color: #cc0066;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.content-section a:hover {
+  color: #99004d;
+}
+
+.supportBtn{
+  background: linear-gradient(135deg, #ff69b4, #ff1493);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
